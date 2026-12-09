@@ -1546,13 +1546,13 @@
     "brace-expansion": "2.1.7",
     "express": "5.2.1",
     "jsonc-parser": "3.3.1",
-    "node-forge": "1.4.0",
+    "node-forge": "1.4.4",
     "tree-sitter-c-sharp": "0.23.5",
     "tree-sitter-java": "0.23.5",
     "tree-sitter-rust": "0.24.0",
     "vscode-jsonrpc": "8.2.1",
     "web-tree-sitter": "0.26.9",
-    "ws": "8.21.0"
+    "ws": "8.23.0"
   },
   "resolutions": {
     "braces": "3.0.3",
@@ -1578,7 +1578,7 @@
     "browserslist": "4.28.7",
     "fast-uri": "3.1.6",
     "qs": "6.16.1",
-    "ws": "8.21.0",
+    "ws": "8.23.0",
     "js-yaml": "4.3.2",
     "markdown-it": "14.2.0",
     "form-data": "4.0.6",
